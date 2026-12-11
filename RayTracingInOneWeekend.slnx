@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="RayTracingInOneWeekend.vcxproj" />
+  <Project Path="RayTracingInOneWeekend.vcxproj" Id="1bea35e5-89c3-4463-9773-ba01954de0ae" />
 </Solution>
