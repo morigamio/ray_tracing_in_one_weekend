@@ -71,3 +71,4 @@ Testing/
 "build/" 
 "x64/" 
 "*.ppm" 
+"RayTraci.*/" 
