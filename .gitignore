@@ -66,9 +66,9 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
-".vs/" 
-"out/" 
-"build/" 
-"x64/" 
-"*.ppm" 
-"RayTraci.*/" 
+.vs/
+out/
+build/
+x64/
+*.ppm
+RayTraci.*/
